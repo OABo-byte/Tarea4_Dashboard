@@ -43,7 +43,7 @@ El dashboard incluye:
 1. Clonar el repositorio:
 
    ```bash
-   git clone URL_DEL_REPOSITORIO
+   git clone https://github.com/OABo-byte/Tarea4_Dashboard.git
    ```
 
 2. Ingresar a la carpeta del proyecto:
